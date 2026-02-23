@@ -1,0 +1,230 @@
+.wst-admin-wrap {
+    max-width: 1200px;
+}
+
+.wst-admin-title {
+    margin-bottom: 16px;
+}
+
+.wst-admin-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 18px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+.wst-admin-header-left {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.wst-admin-plugin-name {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.wst-admin-plugin-desc {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.wst-admin-header-right img {
+    max-height: 32px;
+    width: auto;
+}
+
+.wst-admin-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.wst-admin-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px 22px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    border: 1px solid #e5e7eb;
+}
+
+.wst-preview-box {
+    margin-top: 10px;
+}
+
+.wst-preview-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.wst-preview-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.wst-preview-row > label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.wst-preview-controls label {
+    font-size: 12px;
+}
+
+.wst-admin-card h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.wst-admin-table {
+    margin-top: 10px;
+}
+
+.wst-admin-table th {
+    width: 220px;
+}
+
+.wst-days-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.wst-day-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.wst-day-row.wst-day-active {
+    background: #0676ff;
+    border-color: #0676ff;
+}
+
+.wst-day-row.wst-day-active .wst-day-label span {
+    color: #ffffff;
+}
+
+.wst-day-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.wst-day-row input[type="time"] {
+    max-width: 130px;
+}
+
+/* Blocked dates chips */
+#wst_blocked_dates_chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+/* Podgląd w panelu admina – bez dużego dolnego marginesu jak w koszyku */
+.wst-admin-wrap .woocommerce-cart .wst-shipping-time {
+    margin-bottom: 0;
+}
+
+.wst-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #eef2ff;
+    color: #111827;
+    font-size: 12px;
+}
+
+.wst-chip button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #6b7280;
+    padding: 0;
+    line-height: 1;
+}
+
+.wst-chip button:hover {
+    color: #111827;
+}
+
+.wst-blocked-date-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.wst-blocked-date-controls input[type="date"] {
+    max-width: 180px;
+}
+
+/* Toggle switch */
+.wst-toggle {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.wst-toggle input {
+    display: none;
+}
+
+.wst-toggle-slider {
+    position: relative;
+    width: 42px;
+    height: 24px;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+    transition: background-color 0.2s ease;
+}
+
+.wst-toggle-slider::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+    transition: transform 0.2s ease;
+}
+
+.wst-toggle input:checked + .wst-toggle-slider {
+    background-color: #16a34a;
+}
+
+.wst-toggle input:checked + .wst-toggle-slider::before {
+    transform: translateX(18px);
+}
+
+.wst-toggle-label {
+    font-weight: 500;
+}
